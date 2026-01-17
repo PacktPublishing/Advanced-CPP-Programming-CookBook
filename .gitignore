@@ -1,0 +1,51 @@
+# Build directories
+build/
+dist/
+cmake-build-debug/
+cmake-build-release/
+cmake-build-*/
+
+# CMake cache
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Compiled objects
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Dependencies
+/lib/
+/include/
+
+# Visual Studio files
+.vs/
+*.vcxproj
+*.vcxproj.user
+*.sln
+
+# Clang/LLVM
+.clang-format
+compile_commands.json
+
+# OS-specific
+.DS_Store
+Thumbs.db
